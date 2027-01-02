@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://mansoor.ifree.page/">
-  <img src="./assets/hero.svg" width="100%" alt="Syed Mansoor Akhter â€” Prompt Engineer, UI/UX Designer, and Cross-Platform Engineer" />
+  <img src="./assets/hero.svg" width="100%" alt="Syed Mansoor Akhter — Prompt Engineer, UI/UX Designer, and Cross-Platform Engineer" />
 </a>
 
 <br /><br />
@@ -20,9 +20,9 @@
 
 ### About
 
-I'm **Syed Mansoor Akhter** â€” a **4th-year B.Tech CSE student** at the **Academy of Technology** (Adisaptagram, Kolkata), working as a **Prompt Engineer**, **UI/UX Designer**, and **Cross-Platform Engineer**.
+I'm **Syed Mansoor Akhter** — a **4th-year B.Tech CSE student** at the **Academy of Technology** (Adisaptagram, Kolkata), working as a **Prompt Engineer**, **UI/UX Designer**, and **Cross-Platform Engineer**.
 
-I design and ship **offline-first, visually sharp utilities** across **Windows**, **Android**, and the **Web** â€” pairing native performance (`C# / .NET 8 / D3D11`, `Kotlin / Jetpack Compose`, `Python`, `Three.js / GLSL`) with calm, zero-clutter interfaces and verified local releases. Currently expanding into **DevOps** and end-to-end delivery pipelines.
+I design and ship **offline-first, visually sharp utilities** across **Windows**, **Android**, and the **Web** — pairing native performance (`C# / .NET 8 / D3D11`, `Kotlin / Jetpack Compose`, `Python`, `Three.js / GLSL`) with calm, zero-clutter interfaces and verified local releases. Currently expanding into **DevOps** and end-to-end delivery pipelines.
 
 <br />
 
@@ -41,7 +41,7 @@ I design and ship **offline-first, visually sharp utilities** across **Windows**
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mansoor9635/ShotSense">ShotSense</a> &nbsp;<code>v1.4.1</code></h4>
       <p>Liquid Glass Windows 10/11 screenshot, redaction, and screen toolkit. Features DXGI 1.2 HDR-to-sRGB capture, a spring-physics morphing toolbar, scrolling stitch, offline OCR, pixel-baked blackout redaction, and H.264 MP4 / GIF89a recording with an in-app SHA-256 updater.</p>
-      <p><sub><b>Stack:</b> C# Â· .NET 8 Â· WPF Â· Direct3D 11 Â· Media Foundation Â· HLSL</sub></p>
+      <p><sub><b>Stack:</b> C# · .NET 8 · WPF · Direct3D 11 · Media Foundation · HLSL</sub></p>
       <p>
         <a href="https://github.com/Mansoor9635/ShotSense/releases/download/v1.4.1/ShotSense-Setup-1.4.1.exe"><img src="https://img.shields.io/badge/Windows_Installer-00E87B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzA0MEEwNiI%2BPHBhdGggZD0iTTIgMy41aDl2OEgyek0xMyAzLjVoOXY4aC05ek0yIDEyLjVoOXY4SDJ6TTEzIDEyLjVoOXY4aC05eiIvPjwvc3ZnPg%3D%3D" alt="Download ShotSense Windows Installer" /></a>
         <a href="https://github.com/Mansoor9635/ShotSense/releases/tag/v1.4.1"><img src="https://img.shields.io/badge/Release_Notes-0B1B12?style=flat-square&logo=github&logoColor=00E87B" alt="ShotSense v1.4.1 Release" /></a>
@@ -50,7 +50,7 @@ I design and ship **offline-first, visually sharp utilities** across **Windows**
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mansoor9635/prism-pdf-studio">PrismPDF Studio</a> &nbsp;<code>v1.6.1</code></h4>
       <p>Native, 100% offline <b>Windows 11 &amp; Android</b> PDF viewer, inline editor, and 43-tool suite. Ships Sejda-style text editing, RapidOCR / ML Kit OCR, Haze 2.3.0 tiered frosted &amp; liquid glass UI, custom accent theming, and in-place GitHub Releases updates.</p>
-      <p><sub><b>Stack:</b> Kotlin Â· Jetpack Compose Â· Python Â· PySide6 Â· PyMuPDF Â· ONNX</sub></p>
+      <p><sub><b>Stack:</b> Kotlin · Jetpack Compose · Python · PySide6 · PyMuPDF · ONNX</sub></p>
       <p>
         <a href="https://github.com/Mansoor9635/prism-pdf-studio/releases/download/v1.6.1/PrismPDFStudio_Setup_1.6.1.exe"><img src="https://img.shields.io/badge/Windows_x64-00E87B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzA0MEEwNiI%2BPHBhdGggZD0iTTIgMy41aDl2OEgyek0xMyAzLjVoOXY4aC05ek0yIDEyLjVoOXY4SDJ6TTEzIDEyLjVoOXY4aC05eiIvPjwvc3ZnPg%3D%3D" alt="Download PrismPDF Windows Installer" /></a>
         <a href="https://github.com/Mansoor9635/prism-pdf-studio/releases/download/v1.6.1/PrismPDFStudio-1.6.1-arm64-v8a.apk"><img src="https://img.shields.io/badge/Android_APK-0B1B12?style=flat-square&logo=android&logoColor=00E87B" alt="Download PrismPDF Android APK" /></a>
@@ -61,7 +61,7 @@ I design and ship **offline-first, visually sharp utilities** across **Windows**
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mansoor9635/OmniSense">OmniSense</a> &nbsp;<code>v0.4.1</code></h4>
       <p>Privacy-first, 100% offline universal Android device search engine with <b>zero <code>INTERNET</code> permission</b>. Combines SQLite FTS5, ML Kit OCR/barcodes, and bundled SigLIP + BGE-small-en-v1.5 ONNX models for semantic photo, PDF, note, archive, and code search with pixel-baked redaction.</p>
-      <p><sub><b>Stack:</b> Kotlin Â· Compose Â· Room 3 FTS5 Â· ONNX Â· Media3 Â· ML Kit</sub></p>
+      <p><sub><b>Stack:</b> Kotlin · Compose · Room 3 FTS5 · ONNX · Media3 · ML Kit</sub></p>
       <p>
         <a href="https://github.com/Mansoor9635/OmniSense/releases/download/v0.4.1/app-release.apk"><img src="https://img.shields.io/badge/Android_APK-00E87B?style=flat-square&logo=android&logoColor=040A06" alt="Download OmniSense APK" /></a>
         <a href="https://github.com/Mansoor9635/OmniSense/releases/tag/v0.4.1"><img src="https://img.shields.io/badge/Release_Notes-0B1B12?style=flat-square&logo=github&logoColor=00E87B" alt="OmniSense v0.4.1 Release" /></a>
@@ -70,7 +70,7 @@ I design and ship **offline-first, visually sharp utilities** across **Windows**
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mansoor9635/a2z-studio">A2Z Studio</a> &nbsp;<code>v1.0.8</code></h4>
       <p>Native on-device Android media, PDF, text, and archive converter with <b>24 tools &amp; 70 output formats</b>. Built around a calm Adaptive Depth UI, lazy-loaded FFmpegKit 8.1.9 + hardware Media3 Transformer, offline natural-language search, and <code>294 ms</code> verified cold starts.</p>
-      <p><sub><b>Stack:</b> Kotlin Â· Compose Â· Media3 Â· FFmpegKit Â· PDFBox Â· Room</sub></p>
+      <p><sub><b>Stack:</b> Kotlin · Compose · Media3 · FFmpegKit · PDFBox · Room</sub></p>
       <p>
         <a href="https://github.com/Mansoor9635/a2z-studio/releases/download/v1.0.8/A2Z-Studio-v1.0.8-arm64-v8a.apk"><img src="https://img.shields.io/badge/Android_arm64-00E87B?style=flat-square&logo=android&logoColor=040A06" alt="Download A2Z Studio APK" /></a>
         <a href="https://github.com/Mansoor9635/a2z-studio/releases/tag/v1.0.8"><img src="https://img.shields.io/badge/Release_Notes-0B1B12?style=flat-square&logo=github&logoColor=00E87B" alt="A2Z Studio v1.0.8 Release" /></a>
@@ -80,8 +80,8 @@ I design and ship **offline-first, visually sharp utilities** across **Windows**
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mansoor9635/tubeforge-studio">TubeForge Studio</a> &nbsp;<code>v5.0.1</code></h4>
-      <p>Local-first YouTube, Instagram &amp; Facebook media downloader and <b>13-format converter</b>. Available as a Windows desktop app, standalone Android APK, self-hosted FastAPI web workbench, PWA, and Docker image â€” MIT licensed with no cloud uploads.</p>
-      <p><sub><b>Stack:</b> Kotlin Â· Compose Â· Python Â· FastAPI Â· yt-dlp Â· FFmpeg Â· Docker</sub></p>
+      <p>Local-first YouTube, Instagram &amp; Facebook media downloader and <b>13-format converter</b>. Available as a Windows desktop app, standalone Android APK, self-hosted FastAPI web workbench, PWA, and Docker image — MIT licensed with no cloud uploads.</p>
+      <p><sub><b>Stack:</b> Kotlin · Compose · Python · FastAPI · yt-dlp · FFmpeg · Docker</sub></p>
       <p>
         <a href="https://github.com/Mansoor9635/tubeforge-studio/releases/download/v5.0.1/TubeForgeStudio-v5.0.1.apk"><img src="https://img.shields.io/badge/Android_APK-00E87B?style=flat-square&logo=android&logoColor=040A06" alt="Download TubeForge Android APK" /></a>
         <a href="https://github.com/Mansoor9635/tubeforge-studio/releases"><img src="https://img.shields.io/badge/All_Releases-0B1B12?style=flat-square&logo=github&logoColor=00E87B" alt="TubeForge Releases" /></a>
@@ -89,8 +89,8 @@ I design and ship **offline-first, visually sharp utilities** across **Windows**
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Mansoor9635/mansoor-portfolio">Mansoor Portfolio</a> &nbsp;<code>v1.5.0</code></h4>
-      <p>Interactive 3D emerald portfolio featuring a custom GLSL fluid-reveal hero shader, Three.js 3D Lab &amp; sculptural collage, live GitHub REST API sync, cross-project Update Logs, SPA history routing, and a botanical sage / obsidian toggle â€” zero build step.</p>
-      <p><sub><b>Stack:</b> JavaScript Â· Three.js Â· WebGL GLSL Â· CSS Â· HTML</sub></p>
+      <p>Interactive 3D emerald portfolio featuring a custom GLSL fluid-reveal hero shader, Three.js 3D Lab &amp; sculptural collage, live GitHub REST API sync, cross-project Update Logs, SPA history routing, and a botanical sage / obsidian toggle — zero build step.</p>
+      <p><sub><b>Stack:</b> JavaScript · Three.js · WebGL GLSL · CSS · HTML</sub></p>
       <p>
         <a href="https://mansoor.ifree.page/"><img src="https://img.shields.io/badge/Live_Site-00E87B?style=flat-square&logo=googlechrome&logoColor=040A06" alt="Visit Mansoor Portfolio" /></a>
         <a href="https://github.com/Mansoor9635/mansoor-portfolio/releases/tag/v1.5.0"><img src="https://img.shields.io/badge/Release_Notes-0B1B12?style=flat-square&logo=github&logoColor=00E87B" alt="Portfolio v1.5.0 Release" /></a>
@@ -105,11 +105,11 @@ I design and ship **offline-first, visually sharp utilities** across **Windows**
 
 | Project | Platform | Latest | Highlights | License |
 | :--- | :--- | :---: | :--- | :---: |
-| [**ShotSense**](https://github.com/Mansoor9635/ShotSense) | Windows x64 | [`v1.4.1`](https://github.com/Mansoor9635/ShotSense/releases/tag/v1.4.1) | HDRâ†’sRGB capture, OCR, blackout redaction, MP4/GIF | Source |
-| [**PrismPDF Studio**](https://github.com/Mansoor9635/prism-pdf-studio) | Windows Â· Android | [`v1.6.1`](https://github.com/Mansoor9635/prism-pdf-studio/releases/tag/v1.6.1) | 43 PDF tools, inline editor, Haze 2.3.0 glass | Source |
+| [**ShotSense**](https://github.com/Mansoor9635/ShotSense) | Windows x64 | [`v1.4.1`](https://github.com/Mansoor9635/ShotSense/releases/tag/v1.4.1) | HDR→sRGB capture, OCR, blackout redaction, MP4/GIF | Source |
+| [**PrismPDF Studio**](https://github.com/Mansoor9635/prism-pdf-studio) | Windows · Android | [`v1.6.1`](https://github.com/Mansoor9635/prism-pdf-studio/releases/tag/v1.6.1) | 43 PDF tools, inline editor, Haze 2.3.0 glass | Source |
 | [**OmniSense**](https://github.com/Mansoor9635/OmniSense) | Android | [`v0.4.1`](https://github.com/Mansoor9635/OmniSense/releases/tag/v0.4.1) | Offline SigLIP + BGE-small AI, zero `INTERNET` perm | Source |
 | [**A2Z Studio**](https://github.com/Mansoor9635/a2z-studio) | Android | [`v1.0.8`](https://github.com/Mansoor9635/a2z-studio/releases/tag/v1.0.8) | 24 tools, 70 formats, `294 ms` cold start | Source |
-| [**TubeForge Studio**](https://github.com/Mansoor9635/tubeforge-studio) | Windows Â· Android Â· Web | [`v5.0.1`](https://github.com/Mansoor9635/tubeforge-studio/releases/tag/v5.0.1) | `yt-dlp` + FFmpeg, 13 formats, Docker-ready | MIT |
+| [**TubeForge Studio**](https://github.com/Mansoor9635/tubeforge-studio) | Windows · Android · Web | [`v5.0.1`](https://github.com/Mansoor9635/tubeforge-studio/releases/tag/v5.0.1) | `yt-dlp` + FFmpeg, 13 formats, Docker-ready | MIT |
 | [**Mansoor Portfolio**](https://github.com/Mansoor9635/mansoor-portfolio) | Web | [`v1.5.0`](https://github.com/Mansoor9635/mansoor-portfolio/releases/tag/v1.5.0) | GLSL shader, Three.js 3D Lab, zero bundler | Source |
 
 </details>
