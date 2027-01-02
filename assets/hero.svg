@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Syed Mansoor Akhter — Prompt Engineer, UI/UX Designer, and Cross-Platform Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040A06"/>
+      <stop offset="55%" stop-color="#07130C"/>
+      <stop offset="100%" stop-color="#040B07"/>
+    </linearGradient>
+
+    <radialGradient id="glowA" cx="82%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#00E87B" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#00B862" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#040A06" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowB" cx="14%" cy="92%" r="45%">
+      <stop offset="0%" stop-color="#00E87B" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#040A06" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="emeraldRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E87B" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#00E87B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00E87B" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBE3D4"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00E87B" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="320" rx="18" ry="18"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.86); }
+      }
+      @keyframes breatheOrb {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 0.62; }
+      }
+      @keyframes slowRotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .dot-pulse { animation: pulseDot 2.8s ease-in-out infinite; transform-origin: 76px 56px; }
+      .orb-breathe { animation: breatheOrb 6s ease-in-out infinite; }
+      .geo-spin { animation: slowRotate 46s linear infinite; transform-origin: 1018px 156px; }
+      .geo-spin-rev { animation: slowRotate 62s linear infinite reverse; transform-origin: 1018px 156px; }
+      @media (prefers-reduced-motion: reduce) {
+        .dot-pulse, .orb-breathe, .geo-spin, .geo-spin-rev { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Base obsidian surface -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <!-- Ambient emerald glows -->
+    <g class="orb-breathe">
+      <rect width="1200" height="320" fill="url(#glowA)"/>
+      <rect width="1200" height="320" fill="url(#glowB)"/>
+    </g>
+
+    <!-- Sculptural geometric emblem (right side, echoing 3D Lab aesthetic) -->
+    <g opacity="0.9">
+      <g class="geo-spin" style="transform-origin: 1018px 172px;">
+        <circle cx="1018" cy="172" r="94" fill="none" stroke="#00E87B" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="6 9"/>
+        <polygon points="1018,86 1093,129 1093,215 1018,258 943,215 943,129" fill="none" stroke="#00E87B" stroke-opacity="0.25" stroke-width="1.2"/>
+      </g>
+      <g class="geo-spin-rev" style="transform-origin: 1018px 172px;">
+        <polygon points="1018,108 1074,172 1018,236 962,172" fill="#00E87B" fill-opacity="0.045" stroke="#00E87B" stroke-opacity="0.38" stroke-width="1.2"/>
+        <circle cx="1018" cy="172" r="58" fill="none" stroke="#7AEFB3" stroke-opacity="0.20" stroke-width="1"/>
+      </g>
+      <circle cx="1018" cy="172" r="22" fill="#00E87B" fill-opacity="0.12" stroke="#00E87B" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="1018" cy="172" r="5.5" fill="#00E87B"/>
+      <line x1="916" y1="172" x2="968" y2="172" stroke="#00E87B" stroke-opacity="0.26" stroke-width="1"/>
+      <line x1="1068" y1="172" x2="1120" y2="172" stroke="#00E87B" stroke-opacity="0.26" stroke-width="1"/>
+      <line x1="1018" y1="70" x2="1018" y2="122" stroke="#00E87B" stroke-opacity="0.26" stroke-width="1"/>
+      <line x1="1018" y1="222" x2="1018" y2="274" stroke="#00E87B" stroke-opacity="0.26" stroke-width="1"/>
+    </g>
+
+    <!-- Editorial hairline crop ticks -->
+    <g stroke="#00E87B" stroke-opacity="0.35" stroke-width="1">
+      <line x1="28" y1="22" x2="40" y2="22"/>
+      <line x1="34" y1="16" x2="34" y2="28"/>
+      <line x1="1160" y1="22" x2="1172" y2="22"/>
+      <line x1="1166" y1="16" x2="1166" y2="28"/>
+      <line x1="28" y1="298" x2="40" y2="298"/>
+      <line x1="34" y1="292" x2="34" y2="304"/>
+      <line x1="1160" y1="298" x2="1172" y2="298"/>
+      <line x1="1166" y1="292" x2="1166" y2="304"/>
+    </g>
+
+    <!-- Top status badge -->
+    <rect x="60" y="42" width="318" height="28" rx="14" fill="#0B1F14" stroke="#1E4A31" stroke-width="1"/>
+    <circle class="dot-pulse" cx="76" cy="56" r="4" fill="#00E87B"/>
+    <text x="90" y="60.5" class="mono" font-size="11" letter-spacing="1.2" fill="#B6D6C2">OFFLINE-FIRST BUILDER  &#183;  KOLKATA, IN</text>
+
+    <!-- Top-right handle -->
+    <text x="1140" y="54" text-anchor="end" class="mono" font-size="11.5" letter-spacing="1.2" fill="#6D947E">@MANSOOR9635  //  PORTFOLIO</text>
+
+    <!-- Main editorial display wordmark -->
+    <text x="58" y="152" class="sans" font-size="56" font-weight="800" letter-spacing="-1.6" fill="url(#nameGrad)">Syed Mansoor Akhter<tspan fill="#00E87B">.</tspan></text>
+
+    <!-- Subtitle -->
+    <text x="60" y="191" class="sans" font-size="20" font-weight="500" letter-spacing="0.1" fill="#A9C7B5">Prompt Engineer   <tspan fill="#00E87B">&#183;</tspan>   UI/UX Designer   <tspan fill="#00E87B">&#183;</tspan>   Cross-Platform Engineer</text>
+
+    <!-- Concise value proposition -->
+    <text x="60" y="222" class="sans" font-size="14.5" font-weight="400" fill="#779A85">Crafting sharp, privacy-first Windows, Android, and Web tools — zero ads, zero cloud lock-in.</text>
+
+    <!-- Accent hairline divider -->
+    <rect x="60" y="251.5" width="800" height="1" fill="url(#emeraldRule)"/>
+
+    <!-- Bottom metadata strip -->
+    <text x="60" y="279" class="mono" font-size="11.5" letter-spacing="0.8" fill="#89AC97">
+      <tspan fill="#00E87B">WINDOWS</tspan>  C# / .NET 8 / D3D11
+      <tspan fill="#28583D">    |    </tspan>
+      <tspan fill="#00E87B">ANDROID</tspan>  Kotlin / Compose
+      <tspan fill="#28583D">    |    </tspan>
+      <tspan fill="#00E87B">WEB</tspan>  Three.js / GLSL
+      <tspan fill="#28583D">    |    </tspan>
+      <tspan fill="#CBE3D4">B.Tech CSE '27 &#183; AOT</tspan>
+    </text>
+
+    <!-- Outer crisp border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#183A26" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="1200" height="20" role="presentation">
+  <defs>
+    <linearGradient id="divLineLeft" x1="20" y1="0" x2="582" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E87B" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#00E87B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E87B" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="divLineRight" x1="618" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E87B" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#00E87B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E87B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="9.4" width="562" height="1.2" fill="url(#divLineLeft)"/>
+  <polygon points="600,4 606,10 600,16 594,10" fill="#00E87B"/>
+  <rect x="618" y="9.4" width="562" height="1.2" fill="url(#divLineRight)"/>
+</svg>
